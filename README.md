@@ -18,7 +18,7 @@ A Data Structures & Algorithms (DSA) project written in **C** that models univer
 
 ---
 
-## 🧠 Core DSA Concepts Used
+## Core DSA Concepts Used
 
 * **Graph (Undirected):** Models two-way connectivity between departments (`adj[u][v] = 1` and `adj[v][u] = 1`).
 * **Adjacency Matrix:** Fixed-size 2D array (`MAX = 10`) for quick connection lookup and matrix visualization.
