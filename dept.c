@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 
 #define MAX 10
@@ -53,19 +54,19 @@ int main() {
     int edges, u, v, start;
     int visited[MAX] = {0};
 
-    printf("Kitne departments hain? ");
+    printf("How many departments are there? ");
     scanf("%d", &n);
 
     for (int i = 0; i < n; i++) {
-        printf("Department %d ka naam: ", i);
+        printf("Enter Department %d name: ", i);
         scanf("%s", dept[i]);
     }
 
-    printf("Kitne connections hain? ");
+    printf("How many connections are there? ");
     scanf("%d", &edges);
 
     for (int i = 0; i < edges; i++) {
-        printf("Connection (u v): ");
+        printf("Enter connection (u v): ");
         scanf("%d %d", &u, &v);
         adj[u][v] = 1;
         adj[v][u] = 1;
@@ -73,7 +74,7 @@ int main() {
 
     showMatrix();
 
-    printf("\nStart department index (0 se %d): ", n - 1);
+    printf("\nEnter starting department index (0 to %d): ", n - 1);
     scanf("%d", &start);
 
     bfs(start);
