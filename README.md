@@ -21,4 +21,73 @@ A Data Structures & Algorithms (DSA) project written in C that models university
 ---
 
 ### 📌 Project Overview & Core DSA Concepts
-- 🏛️ **Graph Modeling:** Represents university departments (`dept[MAX][30]`, indexed `0` to `n -
+- 🏛️ **Graph Modeling:** Represents university departments (`dept[MAX][30]`, indexed `0` to `n - 1`) as vertices and direct links between them as undirected edges (`adj[u][v] = 1` and `adj[v][u] = 1`).
+- 🔢 **Adjacency Matrix (`showMatrix()`):** Uses a fixed-size 2D matrix (`MAX = 10`) to store `1` for a direct connection and `0` for no direct connection, printing each row alongside its department name.
+- 🌐 **BFS & DFS Traversals:** Runs level-by-level exploration via queue (`bfs()`) and recursive depth-first exploration via a `visited` array (`dfs()`) starting from a user-selected department index.
+
+---
+
+### ⚙️ System Modules & Algorithms
+
+<details open>
+<summary><b>1. Adjacency Matrix & Graph Setup</b> <i>(<code>showMatrix()</code> &amp; <code>main()</code>)</i></summary>
+<br/>
+
+[![Graph](https://img.shields.io/badge/Graph_Type-Undirected-3776AB?style=flat-square)](#)
+[![Capacity](https://img.shields.io/badge/Max_Vertices-MAX_%3D_10-brightgreen?style=flat-square)](#)
+
+* **Data Structures:**
+  * `int adj[MAX][MAX]` — Stores bidirectional edge flags (`1` connected, `0` unconnected).
+  * `char dept[MAX][30]` — Stores department names for indices `0` to `n - 1`.
+* **Workflow:**
+  * Reads total departments (`n`), department names, and number of connections (`edges`).
+  * Populates symmetric entries `adj[u][v] = 1` and `adj[v][u] = 1` for each edge `(u, v)`.
+  * Prints the full adjacency matrix with corresponding department labels via `showMatrix()`.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>2. Breadth-First Search</b> <i>(<code>bfs(int start)</code>)</i></summary>
+<br/>
+
+[![Traversal](https://img.shields.io/badge/Traversal-Level_Order_(BFS)-orange?style=flat-square)](#)
+[![Structure](https://img.shields.io/badge/Data_Structure-Queue_(front%2C_rear)-blue?style=flat-square)](#)
+
+* **Mechanism:**
+  * Uses a local `visited[MAX]` tracker and queue array `q[MAX]` with `front` and `rear` pointers.
+  * Marks `start` as visited, enqueues it, and iteratively dequeues vertex `u` to visit unvisited neighbors `v` where `adj[u][v] == 1`.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>3. Depth-First Search</b> <i>(<code>dfs(int u, int visited[])</code>)</i></summary>
+<br/>
+
+[![Traversal](https://img.shields.io/badge/Traversal-Depth_First_(DFS)-red?style=flat-square)](#)
+[![Approach](https://img.shields.io/badge/Approach-Recursion_%2B_Visited-purple?style=flat-square)](#)
+
+* **Mechanism:**
+  * Marks current department index `u` as visited and prints `dept[u]`.
+  * Recursively traverses each unvisited adjacent department `v` (`adj[u][v] == 1`) before backtracking.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>4. Compile, Run &amp; Sample Execution</b> <i>(<code>dept.c</code>)</i></summary>
+<br/>
+
+[![Compiler](https://img.shields.io/badge/Compiler-gcc-black?style=flat-square)](#)
+[![Entrypoint](https://img.shields.io/badge/Source-dept.c-34A853?style=flat-square)](#)
+
+* **Compile &amp; Run:**
+  ```bash
+  git clone [https://github.com/khanboy7170-ux/](https://github.com/khanboy7170-ux/)<repo-name>.git
+  cd <repo-name>
+  gcc dept.c -o dept
+  ./dept
