@@ -15,7 +15,7 @@ A Data Structures & Algorithms (DSA) project written in C that models university
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khanboy7170-ux)
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=490&lines=University+Department+Connection+System;C+Language+Graph+DSA+Project;Adjacency+Matrix+%2B+BFS+%26+DFS;Roll+No.+25EACCA067+%7C+B.Tech+CSE+(AI)" alt="Typing SVG" />
+  <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=490&lines=University+Department+Connection+System;C+Language+Graph+DSA+Project;Adjacency+Matrix+%2B+BFS+%26+DFS;Roll+No.+25EACCA067+%7C+B.Tech+CSE+(AI](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=490&lines=University+Department+Connection+System;C+Language+Graph+DSA+Project;Adjacency+Matrix+%2B+BFS+%26+DFS;Roll+No.+25EACCA067+%7C+B.Tech+CSE+(AI))" alt="Typing SVG" />
 </p>
 
 ---
@@ -24,6 +24,18 @@ A Data Structures & Algorithms (DSA) project written in C that models university
 - 🏛️ **Graph Modeling:** Represents university departments (`dept[MAX][30]`, indexed `0` to `n - 1`) as vertices and direct links between them as undirected edges (`adj[u][v] = 1` and `adj[v][u] = 1`).
 - 🔢 **Adjacency Matrix (`showMatrix()`):** Uses a fixed-size 2D matrix (`MAX = 10`) to store `1` for a direct connection and `0` for no direct connection, printing each row alongside its department name.
 - 🌐 **BFS & DFS Traversals:** Runs level-by-level exploration via queue (`bfs()`) and recursive depth-first exploration via a `visited` array (`dfs()`) starting from a user-selected department index.
+
+---
+
+### 🏗️ Architecture & Mind Map
+
+<p align="center">
+  <img src="1798514825578.png" alt="University Department Connection System Architecture" width="100%" />
+</p>
+
+<p align="center">
+  <img src="mindmap.png" alt="University Department Connection System Mind Map" width="100%" />
+</p>
 
 ---
 
@@ -87,7 +99,10 @@ A Data Structures & Algorithms (DSA) project written in C that models university
 
 * **Compile &amp; Run:**
   ```bash
-  git clone [https://github.com/khanboy7170-ux/](https://github.com/khanboy7170-ux/)<repo-name>.git
-  cd <repo-name>
+  git clone https://github.com/khanboy7170-ux/university-department-connection-system.git
+  cd university-department-connection-system
   gcc dept.c -o dept
   ./dept
+  ```
+
+</details>
